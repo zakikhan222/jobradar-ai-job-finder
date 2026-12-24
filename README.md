@@ -1,7 +1,7 @@
 # JobRadar: AI Automation Job Finder (n8n)
 LinkedIn aur RSS se AI Automation jobs dhoond kar Google Sheets mein save aur Gmail par bhejta hai.
 
-![Workflow](workflow.png.png)
+![Workflow](Workflow-png2.png)
 
 ## Workflow
 1. Schedule Trigger workflow chalata hai
